@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Details - Know-Bike</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">KNOW-BIKE</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="login.html" class="login-btn">Login / Signup</a></li>
+        </ul>
+    </nav>
+
+    <!-- Detail Content -->
+    <div class="container">
+        <div style="margin-bottom: 20px;">
+            <a href="index.html" style="color: #666;">&larr; Back to Home</a>
+        </div>
+
+        <div class="detail-container">
+            <div class="detail-img-box">
+                <img id="detailImg" src="" alt="Bike Image" class="detail-img">
+            </div>
+
+            <div class="detail-info">
+                <h1 class="detail-title" id="detailName">Loading...</h1>
+                <div class="detail-price" id="detailPrice"></div>
+
+                <h3 style="margin-top: 20px; border-bottom: 2px solid #ddd; padding-bottom: 10px;">Specifications</h3>
+                <table class="specs-table">
+                    <tr>
+                        <td>Engine Capacity</td>
+                        <td id="specEngine">-</td>
+                    </tr>
+                    <tr>
+                        <td>Mileage</td>
+                        <td id="specMileage">-</td>
+                    </tr>
+                    <tr>
+                        <td>Max Power</td>
+                        <td id="specPower">-</td>
+                    </tr>
+                    <tr>
+                        <td>Kerb Weight</td>
+                        <td id="specWeight">-</td>
+                    </tr>
+                    <tr>
+                        <td>Body Type</td>
+                        <td id="specType">-</td>
+                    </tr>
+                </table>
+                <div style="margin-top: 15px;">
+                    <button id="btnReadReviews" class="review-btn-colorful">Read User Reviews</button>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <button class="cta-btn">Get On-Road Price</button>
+                    <button class="cta-btn" style="background-color: #333; margin-top: 10px;">Contact Dealer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer style="background: #222; color: #fff; padding: 40px; text-align: center; margin-top: 50px;">
+        <p>&copy; 2024 Know-Bike. All rights reserved.</p>
+    </footer>
+
+    <!-- Review Modal -->
+    <div id="reviewModal" class="modal">
+        <div class="modal-content review-modal-content">
+            <span class="close-btn" onclick="closeReviewModal()">&times;</span>
+            <h2 id="reviewModalTitle">Reviews</h2>
+            <div id="reviewList" class="review-list">
+                <!-- Reviews will be listed here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motorcycle Industry News - Know-Bike</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .news-container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .news-item {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            border-left: 5px solid var(--primary-color);
+            transition: transform 0.2s;
+        }
+
+        .news-item:hover {
+            transform: translateX(5px);
+        }
+
+        .news-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .news-date {
+            font-size: 14px;
+            color: #888;
+            margin-bottom: 15px;
+        }
+
+        .news-content {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .hero-mini {
+            height: 200px;
+            background: linear-gradient(to right, #111, #333);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">KNOW-BIKE</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="news.html" class="active">News</a></li>
+            <li><a href="#" onclick="openEMIModal(); return false;">EMI Calculator</a></li>
+            <li><a href="login.html" class="login-btn">Login / Signup</a></li>
+        </ul>
+    </nav>
+
+    <!-- Mini Hero -->
+    <header class="hero hero-mini">
+        <h1>Industry News & Updates</h1>
+    </header>
+
+    <!-- News Content -->
+    <div class="news-container">
+        <!-- News Items -->
+
+        <div class="news-item">
+            <div class="news-title">Indian 2W Market Surpasses 2 Crore Sales Milestone</div>
+            <div class="news-date">Latest Update</div>
+            <div class="news-content">
+                The Indian two-wheeler market has officially crossed the 20 million (2 Crore) unit mark in sales for
+                2025, recording a solid 5% increase compared to approximately 1.9 crore units sold in 2024. This marks a
+                significant recovery for the industry.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Motorcycle Production Sees Double-Digit Growth</div>
+            <div class="news-date">Production Update</div>
+            <div class="news-content">
+                India's motorcycle production surged by 11.3% in 2024-25, reaching a total of 23.88 million units. This
+                production boom is driven by both domestic recovery and a sharp rise in export demands.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Exports Hit Record High of 4.94 Million Units</div>
+            <div class="news-date">Export Market</div>
+            <div class="news-content">
+                Indian manufacturers have exported a record 4.94 million units in 2025, achieving a massive 24.2% jump
+                YoY. African and South Asian markets continue to be the biggest consumers of Indian-made bikes.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Hero MotoCorp Retains Market Leadership</div>
+            <div class="news-date">Company Report</div>
+            <div class="news-content">
+                Hero MotoCorp remains the largest two-wheeler manufacturer in India, selling 57.5 lakh units in 2025
+                with a 2% growth, maintaining its dominance in the commuter segment.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">TVS Motor Company Records 15.7% Growth</div>
+            <div class="news-date">Company Report</div>
+            <div class="news-content">
+                TVS Motor Company has emerged as one of the fastest-growing major players, posting a substantial 15.7%
+                increase in sales to reach 39.8 lakh units in 2025, driven by strong Apache and Jupiter sales.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Honda Sale Figures for 2025</div>
+            <div class="news-date">Company Report</div>
+            <div class="news-content">
+                Honda Motorcycle and Scooter India (HMSI) retained its second position in the market with 54 lakh units
+                sold, registering a 1.9% hike over the previous year.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Suzuki Motorcycle India Posts Double Digit Growth</div>
+            <div class="news-date">Company Report</div>
+            <div class="news-content">
+                Suzuki Motorcycle India witnessed a strong year with a 10.8% hike in sales, closing the year with 11.3
+                lakh units sold, thanks to the continued success of the Access 125 and Gixxer series.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Royal Enfield Surges in Global Markets</div>
+            <div class="news-date">Global Trends</div>
+            <div class="news-content">
+                Royal Enfield has been pegged as the fastest-growing brand in the premium segment globally for Q1 2025,
+                recording a massive 22.8% surge in international sales.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Electric Two-Wheeler Sales Break Records</div>
+            <div class="news-date">EV Sector</div>
+            <div class="news-content">
+                Retail sales for electric two-wheelers in India hit approximately 1.28 million units in 2025, marking an
+                11% year-on-year increase. EVs now account for about 6.3% of overall two-wheeler sales.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">December 2025 Sees Massive 39% Sales Spike</div>
+            <div class="news-date">Monthly Report</div>
+            <div class="news-content">
+                The final month of 2025 was a blockbuster, with December dispatches recording a striking 39.4% jump
+                compared to December 2024, indicating strong year-end demand.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Scooters Outpacing Motorcycle Growth</div>
+            <div class="news-date">Market Trends</div>
+            <div class="news-content">
+                Scooter wholesales demonstrated healthy expansion at 12.7% in 2025, significantly outpacing motorcycle
+                dispatches which grew by a modest 1.1%, suggesting a shift towards urban mobility solutions.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Festive Season 2025 Was a Key Driver</div>
+            <div class="news-date">Market Analysis</div>
+            <div class="news-content">
+                Analysts report that a bumper festive season in Q3 2025 was responsible for nearly 17% growth in that
+                quarter alone, helping the industry reach its annual targets.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">2026 Forecast: 6.5% Growth Expected</div>
+            <div class="news-date">Future Outlook</div>
+            <div class="news-content">
+                Looking ahead, the industry anticipates the positive momentum to continue into 2026 with a projected
+                6.5% growth, supported by stable macroeconomic conditions and fuel prices.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Bajaj Auto Sales Dip Slightly</div>
+            <div class="news-date">Company Report</div>
+            <div class="news-content">
+                Bajaj Auto registered a 5.1% decline in domestic numbers with 22.2 lakh units sold in 2025, though its
+                export numbers remain robust.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Indian Motorcycle Market Value to Double by 2033</div>
+            <div class="news-date">Long Term Forecast</div>
+            <div class="news-content">
+                The Indian motorcycle market size was valued at USD 3.03 Billion in 2024 and is projected to reach USD
+                5.23 Billion by 2033, growing at a CAGR of 6.26%.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Electric Motorcycle Sales specifically up 17%</div>
+            <div class="news-date">EV Sector</div>
+            <div class="news-content">
+                While scooters dominate the EV space, electric motorcycle sales specifically grew 17.3% in 2024 to over
+                1.2 million units, showing rising acceptance of e-bikes.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">GST and Tax Relief Fueling Demand</div>
+            <div class="news-date">Policy Impact</div>
+            <div class="news-content">
+                Recent income tax relief and stable GST rates have been cited by experts as key drivers improving
+                disposable income and fueling the resurgence in domestic two-wheeler demand.
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-title">Urban vs Rural Demand Divergence</div>
+            <div class="news-date">Market Analysis</div>
+            <div class="news-content">
+                A divergence has been observed where urban-centric scooter demand is currently outpacing rural and
+                semi-urban markets where motorcycles traditionally dominate, highlighting changing demographic needs.
+            </div>
+        </div>
+
+    </div>
+
+    <!-- EMI Modal (Reusable) -->
+    <div id="emiModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeEMIModal()">&times;</span>
+            <h2>EMI calculator- calculate your bike loan EMI</h2>
+            <div class="emi-form">
+                <div class="form-group">
+                    <label>Loan Amount (₹)</label>
+                    <input type="number" id="loanAmount" placeholder="Enter Amount">
+                </div>
+                <div class="form-group">
+                    <label>Rate of Interest (%)</label>
+                    <input type="number" id="interestRate" placeholder="Enter Rate">
+                </div>
+                <button onclick="calculateEMI()" class="cta-btn">Calculate EMI</button>
+            </div>
+            <div id="emiResult" class="emi-result"></div>
+        </div>
+    </div>
+
+    <footer style="background: #222; color: #fff; padding: 40px; text-align: center; margin-top: 50px;">
+        <p>&copy; 2024 Know-Bike. All rights reserved.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
